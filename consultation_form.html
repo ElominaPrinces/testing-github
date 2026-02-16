@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Medical Consultation Form</title>
+
+<style>
+@page {
+    size: 8.5in 13in;
+    margin: 0.5in;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    margin: 0;
+    padding: 0;
+    color: #000;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid #000;
+    padding: 6px;
+    vertical-align: top;
+}
+
+.header-logo {
+    width: 12%;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.header-info {
+    width: 29.33%;
+    font-size: 11px;
+    vertical-align: middle;
+}
+
+.title-row td {
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    text-transform: uppercase;
+    padding: 10px;
+}
+
+.field-container {
+    display: flex;
+    align-items: flex-end;
+    width: 100%;
+}
+
+.label-text {
+    font-size: 15px;
+    margin-right: 8px;
+    white-space: nowrap;
+}
+
+.underline-fill {
+    flex-grow: 1;
+    border-bottom: 1px solid #000;
+    height: 18px;
+}
+
+.section-header {
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+.column-label {
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.notes-content {
+    height: 8.5in;
+}
+
+@media print {
+    body {
+       print-color-adjust: exact;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<table>
+<tr>
+    <td class="header-logo">
+    <img src="logo.png" alt="Logo" width="55">
+    </td>
+    <td class="header-info">Reference No.: BatStateU-FO-HSD-08</td>
+    <td class="header-info">Effectivity Date: May 18, 2022</td>
+    <td class="header-info">Revision No.: 01</td>
+</tr>
+</table>
+
+<!-- Title -->
+<table>
+<tr class="title-row">
+    <td colspan="4">MEDICAL CONSULTATION FORM</td>
+</tr>
+</table>
+
+<!-- Patient Info -->
+<table>
+<tr>
+    <td colspan="4" style="border-bottom:none;">
+        <div style="display:flex; gap:20px;">
+            <div class="field-container" style="flex:2;">
+                <span class="label-text">Name:</span>
+                <div class="underline-fill"></div>
+            </div>
+
+            <div class="field-container" style="flex:1;">
+                <span class="label-text">Program/Office:</span>
+                <div class="underline-fill"></div>
+            </div>
+        </div>
+    </td>
+</tr>
+
+<tr>
+    <td colspan="4" style="border-top:none;">
+        <div class="field-container">
+            <span class="label-text">Address:</span>
+            <div class="underline-fill"></div>
+        </div>
+    </td>
+</tr>
+</table>
+
+<!-- Notes Section -->
+<table>
+<colgroup>
+    <col style="width:9%;">
+    <col style="width:41%;">
+    <col style="width:9%;">
+    <col style="width:41%;">
+</colgroup>
+
+<thead>
+<tr>
+    <th colspan="2" class="section-header">NURSE'S NOTES</th>
+    <th colspan="2" class="section-header">DOCTOR'S NOTES</th>
+</tr>
+<tr>
+    <th class="column-label">Date</th>
+    <th class="column-label">Notes</th>
+    <th class="column-label">Date</th>
+    <th class="column-label">Notes</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+    <td class="notes-content"></td>
+    <td class="notes-content"></td>
+    <td class="notes-content"></td>
+    <td class="notes-content"></td>
+</tr>
+</tbody>
+</table>
+
+</body>
+</html>
